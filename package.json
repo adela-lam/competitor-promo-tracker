@@ -1,0 +1,19 @@
+{
+  "name": "competitor-promo-tracker",
+  "version": "1.0.0",
+  "description": "Track any competitor's promotions: paste a link for an instant read, or add it to a list for a free daily scrape with history.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape": "node scraper/run.mjs",
+    "demo-data": "node scraper/make-demo-data.mjs",
+    "test": "node --test",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}
