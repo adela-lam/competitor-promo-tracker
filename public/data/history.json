@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T09:19:20.456Z",
+ "updatedAt": "2026-11-27T12:09:38.449Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -249,12 +249,12 @@
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 50,
-   "advertisedMax": 50,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
    "maxDollarOff": 10,
-   "headline": "Shop Sale",
+   "headline": "MEN'S SALE",
    "codes": [
-    "EXTRA20"
+    "EXTRA25"
    ],
    "events": [
     "Black Friday"
