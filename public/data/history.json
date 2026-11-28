@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T12:09:38.449Z",
+ "updatedAt": "2026-11-28T11:58:41.001Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -22,8 +22,151 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 61,
-   "avgDiscount": 46,
+   "avgDiscount": 46
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 38,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "25% off",
+   "codes": [],
+   "events": [
+    "Black Friday",
+    "Flash Sale"
+   ],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 22,
+   "avgDiscount": 29
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 64,
+   "headline": "Black Friday Sale, Save Up to 45%*",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 90,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "15% Off Series 3",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 94,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 30,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "UP TO 30% OFF EVERYTHING",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 10,
+   "headline": "MEN'S SALE",
+   "codes": [
+    "EXTRA25"
+   ],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-11-28",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 75,
+   "advertisedMax": 70,
+   "maxDollarOff": 0,
+   "headline": "Our biggest sale. Your comfiest season.",
+   "codes": [
+    "FLOCKFRIDAY"
+   ],
+   "events": [
+    "Black Friday",
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 75,
+   "avgDiscount": 45,
    "topDeals": [
+    {
+     "title": "Women's Trino® Thong - Peppercorn",
+     "price": 4,
+     "compare": 16,
+     "pct": 75
+    },
     {
      "title": "Men's Allbirds Slide - Verdant Green",
      "price": 16.5,
@@ -47,17 +190,11 @@
      "price": 16.5,
      "compare": 55,
      "pct": 70
-    },
-    {
-     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
-     "price": 36,
-     "compare": 120,
-     "pct": 70
     }
    ]
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
@@ -113,14 +250,14 @@
    ]
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
    "onPromo": true,
    "maxDiscount": 69,
    "advertisedMax": 45,
-   "maxDollarOff": 64,
+   "maxDollarOff": 70,
    "headline": "Black Friday Sale, Save Up to 45%*",
    "codes": [],
    "events": [
@@ -132,7 +269,7 @@
    ],
    "urgency": true,
    "platform": "Shopify",
-   "onSaleShare": 90,
+   "onSaleShare": 89,
    "avgDiscount": 25,
    "topDeals": [
     {
@@ -142,16 +279,16 @@
      "pct": 69
     },
     {
+     "title": "Essentials Complete Cookware Set",
+     "price": 275,
+     "compare": 830,
+     "pct": 67
+    },
+    {
      "title": "Essentials Cookware + Bakeware Set",
      "price": 399,
      "compare": 1058,
      "pct": 62
-    },
-    {
-     "title": "Essentials Complete Cookware Set",
-     "price": 329,
-     "compare": 830,
-     "pct": 60
     },
     {
      "title": "Knife Trio",
@@ -168,7 +305,7 @@
    ]
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -223,7 +360,7 @@
    ]
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -231,20 +368,20 @@
    "maxDiscount": 30,
    "advertisedMax": 30,
    "maxDollarOff": 0,
-   "headline": "UP TO 30% OFF EVERYTHING",
+   "headline": "UP TO 30% OFF LUXURY GIFTS",
    "codes": [],
    "events": [
     "Black Friday"
    ],
    "perks": [],
-   "urgency": false,
+   "urgency": true,
    "platform": "Shopify",
    "onSaleShare": 0,
    "avgDiscount": 0,
    "topDeals": []
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
