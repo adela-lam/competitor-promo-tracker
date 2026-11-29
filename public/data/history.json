@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T11:58:41.001Z",
+ "updatedAt": "2026-11-29T11:59:21.319Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -159,14 +159,145 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 75,
+   "avgDiscount": 45
+  },
+  {
+   "date": "2026-11-28",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 38,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "25% off",
+   "codes": [],
+   "events": [
+    "Black Friday",
+    "Flash Sale"
+   ],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 22,
+   "avgDiscount": 29
+  },
+  {
+   "date": "2026-11-28",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 70,
+   "headline": "Black Friday Sale, Save Up to 45%*",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-11-28",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "15% Off Series 3",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 94,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-11-28",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 30,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "UP TO 30% OFF LUXURY GIFTS",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-11-28",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 10,
+   "headline": "MEN'S SALE",
+   "codes": [
+    "EXTRA25"
+   ],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 70,
+   "advertisedMax": 70,
+   "maxDollarOff": 0,
+   "headline": "Our biggest sale. Your comfiest season.",
+   "codes": [
+    "FLOCKFRIDAY"
+   ],
+   "events": [
+    "Black Friday",
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 67,
    "avgDiscount": 45,
    "topDeals": [
-    {
-     "title": "Women's Trino® Thong - Peppercorn",
-     "price": 4,
-     "compare": 16,
-     "pct": 75
-    },
     {
      "title": "Men's Allbirds Slide - Verdant Green",
      "price": 16.5,
@@ -190,11 +321,17 @@
      "price": 16.5,
      "compare": 55,
      "pct": 70
+    },
+    {
+     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
+     "price": 36,
+     "compare": 120,
+     "pct": 70
     }
    ]
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
@@ -250,7 +387,7 @@
    ]
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -305,7 +442,7 @@
    ]
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -360,7 +497,7 @@
    ]
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -381,7 +518,7 @@
    "topDeals": []
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
