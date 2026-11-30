@@ -2,7 +2,7 @@
 
 **Track any competitor's promotions, every day.** Paste a brand's website for an instant read of its current offers, or add it to a list for a free daily check that builds a promo history over time.
 
-**[Live demo →](https://adela-lam-promo-tracker.vercel.app)** · Built by [Adela Lam](https://adelawlam.wordpress.com), brand & marketing leader
+**[Live demo →](https://adela-lam-promo-tracker.vercel.app)** · Built by [Adela Lam](https://www.adelalam.com), brand & marketing leader
 
 ![Dashboard showing discount depth over time and a promo calendar for four demo brands](docs/screenshot.png)
 
@@ -12,7 +12,7 @@
 
 When you plan promotions, the question that matters most is often **"do we need to match this?"**, not "what's the competitor running?" Answering that well means knowing each competitor's *pattern*: when they go on sale, how deep they go, how long it lasts and whether they're always on promo.
 
-That history usually lives in screenshots and a spreadsheet someone updates by hand. This tool collects it automatically, so promo planning starts from evidence instead of memory. It's the same thinking behind the margin-first promo strategy in my [Growth Strategy case study](https://adelawlam.wordpress.com/promotionstrategy/).
+That history usually lives in screenshots and a spreadsheet someone updates by hand. This tool collects it automatically, so promo planning starts from evidence instead of memory. It's the same thinking behind the margin-first promo strategy in my [Growth Strategy case study](https://www.adelalam.com/promotionstrategy).
 
 ## What it tracks
 
