@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor Promo Tracker · Adela Lam</title>
+<meta name="description" content="An open-source tool that tracks any competitor's promotions. Paste a link for an instant read, or add it to a list for a free daily scrape with history.">
+<meta property="og:title" content="Competitor Promo Tracker">
+<meta property="og:description" content="Track any competitor's sales, discount depth and promo codes, every day. Built by Adela Lam.">
+<meta property="og:image" content="/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="/">Promo<span>Tracker</span></a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a id="gh-link" href="https://github.com/adela-lam/competitor-promo-tracker" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.adelalam.com" target="_blank" rel="noopener">Adela Lam ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow"><span class="rule"></span>Open-source marketing tool</div>
+    <h1>See what competitors are <em>offering,</em> every day.</h1>
+    <p class="lede">Paste any brand's website for an instant read of its current promotions, or add it to the tracking list for a free daily check with full history: discount depth, promo codes, sale events and how much of the catalogue is marked down.</p>
+  </section>
+
+  <section class="card check" aria-labelledby="check-h">
+    <h2 id="check-h" class="card-h">Instant check</h2>
+    <form id="check-form" class="check-form">
+      <label class="sr" for="check-url">Competitor website</label>
+      <input id="check-url" type="text" inputmode="url" placeholder="https://www.brand.com" autocomplete="off" required>
+      <button type="submit">Check promos <span aria-hidden="true">→</span></button>
+    </form>
+    <div id="check-result" class="check-result" aria-live="polite"></div>
+  </section>
+
+  <div id="demo-banner" class="banner" hidden>
+    <strong>You're viewing made-up demo data.</strong> These brands are fictional. Add brands to <code>competitors.txt</code> and the daily check fills this dashboard with live history.
+  </div>
+
+  <section class="kpis" id="kpis" aria-label="Today at a glance"></section>
+
+  <section class="card" aria-labelledby="trend-h">
+    <div class="card-top">
+      <div>
+        <h2 id="trend-h" class="card-h">Deepest discount found</h2>
+        <p class="card-sub">Highest "% off" in each brand's banners or product prices, by day</p>
+      </div>
+      <div class="seg" role="group" aria-label="Time range">
+        <button data-range="30">30 days</button><button data-range="90" class="on">90 days</button><button data-range="all">All</button>
+      </div>
+    </div>
+    <div id="legend" class="legend"></div>
+    <div id="trend" class="chart"></div>
+  </section>
+
+  <section class="card" aria-labelledby="cal-h">
+    <h2 id="cal-h" class="card-h">Promo calendar</h2>
+    <p class="card-sub">Each square is one day. Darker means a deeper discount.</p>
+    <div id="calendar" class="calendar"></div>
+    <div class="scale" id="scale"></div>
+  </section>
+
+  <section class="card" aria-labelledby="table-h">
+    <h2 id="table-h" class="card-h">Latest snapshot</h2>
+    <p class="card-sub" id="table-sub"></p>
+    <div class="table-wrap"><table id="latest"></table></div>
+  </section>
+
+  <section id="how" class="how">
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>Add a competitor.</strong> Paste its link above for an instant read, or add one line to <code>competitors.txt</code> on GitHub to track it daily.</li>
+      <li><strong>It checks every morning.</strong> A free GitHub Action visits each site at 6am Toronto time, reads the public homepage and, for Shopify stores, the public product feed.</li>
+      <li><strong>History builds itself.</strong> Each day's snapshot is saved to the repo, so you can see when competitors go on sale, how deep they go and how long it lasts.</li>
+    </ol>
+    <h3>What it reads</h3>
+    <ul class="ticks">
+      <li>Advertised discounts ("Up to 40% off", "Save $300")</li>
+      <li>Promo codes, sale events and urgency messages</li>
+      <li>Perks: free gifts, bundles, buy one get one</li>
+      <li>Share of catalogue on sale and average markdown (Shopify stores)</li>
+    </ul>
+    <h3>Ground rules</h3>
+    <p>Reads public pages only, identifies itself honestly as a bot, follows each site's robots.txt and waits between sites. Results are automated signals, so confirm anything important on the site itself.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">Built by <a href="https://www.adelalam.com" target="_blank" rel="noopener">Adela Lam</a> · Brand &amp; marketing leader · <span id="updated"></span></div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="/app.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
