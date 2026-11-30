@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T11:59:21.319Z",
+ "updatedAt": "2026-11-30T12:20:35.678Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -296,7 +296,144 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 67,
-   "avgDiscount": 45,
+   "avgDiscount": 45
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 38,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "25% off",
+   "codes": [],
+   "events": [
+    "Black Friday",
+    "Flash Sale"
+   ],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 22,
+   "avgDiscount": 29
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 70,
+   "headline": "Black Friday Sale, Save Up to 45%*",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "15% Off Series 3",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 94,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 30,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "UP TO 30% OFF LUXURY GIFTS",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 10,
+   "headline": "MEN'S SALE",
+   "codes": [
+    "EXTRA25"
+   ],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 70,
+   "advertisedMax": 70,
+   "maxDollarOff": 0,
+   "headline": "Our biggest sale. Your comfiest season.",
+   "codes": [
+    "FLOCKFRIDAY"
+   ],
+   "events": [
+    "Black Friday",
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 62,
+   "avgDiscount": 44,
    "topDeals": [
     {
      "title": "Men's Allbirds Slide - Verdant Green",
@@ -331,19 +468,18 @@
    ]
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 38,
+   "maxDiscount": 82,
    "advertisedMax": 30,
    "maxDollarOff": 0,
    "headline": "25% off",
    "codes": [],
    "events": [
-    "Black Friday",
-    "Flash Sale"
+    "Black Friday"
    ],
    "perks": [
     "Free gift",
@@ -351,43 +487,43 @@
    ],
    "urgency": false,
    "platform": "Shopify",
-   "onSaleShare": 22,
-   "avgDiscount": 29,
+   "onSaleShare": 29,
+   "avgDiscount": 46,
    "topDeals": [
     {
-     "title": "The Glossier Icons",
-     "price": 65,
-     "compare": 105,
-     "pct": 38
+     "title": "Stretch Face Brush",
+     "price": 5,
+     "compare": 28,
+     "pct": 82
     },
     {
-     "title": "Every Single Balm Set",
-     "price": 150,
-     "compare": 224,
-     "pct": 33
+     "title": "Cloud Paint - Dune",
+     "price": 5,
+     "compare": 24,
+     "pct": 79
     },
     {
-     "title": "Boy Brow Duo",
-     "price": 30,
-     "compare": 44,
-     "pct": 32
+     "title": "Cloud Paint - Dusk",
+     "price": 5,
+     "compare": 24,
+     "pct": 79
     },
     {
-     "title": "Ultralip Duo",
-     "price": 30,
-     "compare": 44,
-     "pct": 32
+     "title": "Cloud Paint - Spark",
+     "price": 5,
+     "compare": 24,
+     "pct": 79
     },
     {
-     "title": "Balm Dotcom Trio",
-     "price": 33,
-     "compare": 48,
-     "pct": 31
+     "title": "Hair Comb",
+     "price": 5,
+     "compare": 22,
+     "pct": 77
     }
    ]
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -395,10 +531,10 @@
    "maxDiscount": 69,
    "advertisedMax": 45,
    "maxDollarOff": 70,
-   "headline": "Black Friday Sale, Save Up to 45%*",
+   "headline": "Cyber Monday, Save Up to 45%*",
    "codes": [],
    "events": [
-    "Black Friday"
+    "Cyber Monday"
    ],
    "perks": [
     "Bundle deal",
@@ -442,7 +578,7 @@
    ]
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -497,7 +633,7 @@
    ]
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -518,13 +654,13 @@
    "topDeals": []
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 60,
-   "advertisedMax": 60,
+   "maxDiscount": 50,
+   "advertisedMax": 50,
    "maxDollarOff": 10,
    "headline": "MEN'S SALE",
    "codes": [
@@ -534,7 +670,7 @@
     "Black Friday"
    ],
    "perks": [],
-   "urgency": false,
+   "urgency": true,
    "platform": "Shopify",
    "onSaleShare": null,
    "avgDiscount": null,
