@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:20:35.678Z",
+ "updatedAt": "2026-12-01T13:19:28.330Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -433,39 +433,7 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 62,
-   "avgDiscount": 44,
-   "topDeals": [
-    {
-     "title": "Men's Allbirds Slide - Verdant Green",
-     "price": 16.5,
-     "compare": 55,
-     "pct": 70
-    },
-    {
-     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
-     "price": 34.5,
-     "compare": 115,
-     "pct": 70
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
-     "price": 18,
-     "compare": 60,
-     "pct": 70
-    },
-    {
-     "title": "Men's Allbirds Slide - Spice",
-     "price": 16.5,
-     "compare": 55,
-     "pct": 70
-    },
-    {
-     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
-     "price": 36,
-     "compare": 120,
-     "pct": 70
-    }
-   ]
+   "avgDiscount": 44
   },
   {
    "date": "2026-11-30",
@@ -486,6 +454,135 @@
     "Free shipping"
    ],
    "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 29,
+   "avgDiscount": 46
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 70,
+   "headline": "Cyber Monday, Save Up to 45%*",
+   "codes": [],
+   "events": [
+    "Cyber Monday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "15% Off Series 3",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 94,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 30,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "UP TO 30% OFF LUXURY GIFTS",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 50,
+   "advertisedMax": 50,
+   "maxDollarOff": 10,
+   "headline": "MEN'S SALE",
+   "codes": [
+    "EXTRA25"
+   ],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0,
+   "topDeals": []
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 82,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "25% off",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": true,
    "platform": "Shopify",
    "onSaleShare": 29,
    "avgDiscount": 46,
@@ -523,7 +620,7 @@
    ]
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -578,7 +675,7 @@
    ]
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -633,7 +730,7 @@
    ]
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -654,13 +751,13 @@
    "topDeals": []
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 50,
-   "advertisedMax": 50,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
    "maxDollarOff": 10,
    "headline": "MEN'S SALE",
    "codes": [
