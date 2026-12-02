@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T13:19:28.330Z",
+ "updatedAt": "2026-12-02T13:22:19.486Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -564,8 +564,7 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 0,
-   "avgDiscount": 0,
-   "topDeals": []
+   "avgDiscount": 0
   },
   {
    "date": "2026-12-01",
@@ -585,39 +584,7 @@
    "urgency": true,
    "platform": "Shopify",
    "onSaleShare": 29,
-   "avgDiscount": 46,
-   "topDeals": [
-    {
-     "title": "Stretch Face Brush",
-     "price": 5,
-     "compare": 28,
-     "pct": 82
-    },
-    {
-     "title": "Cloud Paint - Dune",
-     "price": 5,
-     "compare": 24,
-     "pct": 79
-    },
-    {
-     "title": "Cloud Paint - Dusk",
-     "price": 5,
-     "compare": 24,
-     "pct": 79
-    },
-    {
-     "title": "Cloud Paint - Spark",
-     "price": 5,
-     "compare": 24,
-     "pct": 79
-    },
-    {
-     "title": "Hair Comb",
-     "price": 5,
-     "compare": 22,
-     "pct": 77
-    }
-   ]
+   "avgDiscount": 46
   },
   {
    "date": "2026-12-01",
@@ -640,6 +607,167 @@
    "urgency": true,
    "platform": "Shopify",
    "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "15% Off Series 3",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 94,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 30,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "UP TO 30% OFF LUXURY GIFTS",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 10,
+   "headline": "MEN'S SALE",
+   "codes": [
+    "EXTRA25"
+   ],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0,
+   "topDeals": []
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 38,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "Free standard shipping on orders $40+",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 16,
+   "avgDiscount": 19,
+   "topDeals": [
+    {
+     "title": "The Glossier Icons",
+     "price": 65,
+     "compare": 105,
+     "pct": 38
+    },
+    {
+     "title": "The Glossier You Routine",
+     "price": 92,
+     "compare": 127,
+     "pct": 28
+    },
+    {
+     "title": "All of You Set",
+     "price": 134,
+     "compare": 179,
+     "pct": 25
+    },
+    {
+     "title": "Wavy Tray",
+     "price": 20,
+     "compare": 26,
+     "pct": 23
+    },
+    {
+     "title": "Balm Dotcom Trio",
+     "price": 38,
+     "compare": 48,
+     "pct": 21
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 64,
+   "headline": "Holiday Sale: Save up to 45% Off*",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
    "avgDiscount": 25,
    "topDeals": [
     {
@@ -650,21 +778,21 @@
     },
     {
      "title": "Essentials Complete Cookware Set",
-     "price": 275,
+     "price": 349,
      "compare": 830,
-     "pct": 67
-    },
-    {
-     "title": "Essentials Cookware + Bakeware Set",
-     "price": 399,
-     "compare": 1058,
-     "pct": 62
+     "pct": 58
     },
     {
      "title": "Knife Trio",
      "price": 75,
      "compare": 165.99,
      "pct": 55
+    },
+    {
+     "title": "Essentials Cookware + Bakeware Set",
+     "price": 499,
+     "compare": 1058,
+     "pct": 53
     },
     {
      "title": "Titanium Pro Mini Cookware Duo 1.0",
@@ -675,7 +803,7 @@
    ]
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -730,35 +858,35 @@
    ]
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 30,
-   "advertisedMax": 30,
+   "maxDiscount": 20,
+   "advertisedMax": 20,
    "maxDollarOff": 0,
-   "headline": "UP TO 30% OFF LUXURY GIFTS",
+   "headline": "CYBER SALE: 15-20% OFF EVERYTHING",
    "codes": [],
    "events": [
     "Black Friday"
    ],
    "perks": [],
-   "urgency": true,
+   "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 0,
    "avgDiscount": 0,
    "topDeals": []
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
    "maxDiscount": 60,
    "advertisedMax": 60,
-   "maxDollarOff": 10,
+   "maxDollarOff": 0,
    "headline": "MEN'S SALE",
    "codes": [
     "EXTRA25"
