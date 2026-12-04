@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T13:29:00.398Z",
+ "updatedAt": "2026-12-04T12:18:55.879Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -820,8 +820,7 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 0,
-   "avgDiscount": 0,
-   "topDeals": []
+   "avgDiscount": 0
   },
   {
    "date": "2026-12-03",
@@ -841,8 +840,138 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 17,
-   "avgDiscount": 20,
+   "avgDiscount": 20
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 50,
+   "headline": "Holiday Sale: Save up to 45% Off*",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "Sale price From $243",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 12,
+   "avgDiscount": 35
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 20,
+   "advertisedMax": 20,
+   "maxDollarOff": 0,
+   "headline": "CYBER SALE: 15-20% OFF EVERYTHING",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 10,
+   "headline": "BEST OF SALE",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0,
+   "topDeals": []
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 42,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "+ Free gift",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 16,
+   "avgDiscount": 21,
    "topDeals": [
+    {
+     "title": "Holiday Tee",
+     "price": 21,
+     "compare": 36,
+     "pct": 42
+    },
     {
      "title": "The Glossier Icons",
      "price": 65,
@@ -866,17 +995,11 @@
      "price": 134,
      "compare": 179,
      "pct": 25
-    },
-    {
-     "title": "Wavy Tray",
-     "price": 20,
-     "compare": 26,
-     "pct": 23
     }
    ]
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -931,7 +1054,7 @@
    ]
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -984,7 +1107,7 @@
    ]
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -998,14 +1121,14 @@
     "Black Friday"
    ],
    "perks": [],
-   "urgency": false,
+   "urgency": true,
    "platform": "Shopify",
    "onSaleShare": 0,
    "avgDiscount": 0,
    "topDeals": []
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
@@ -1013,7 +1136,7 @@
    "maxDiscount": 40,
    "advertisedMax": 40,
    "maxDollarOff": 10,
-   "headline": "BEST OF SALE",
+   "headline": "",
    "codes": [],
    "events": [],
    "perks": [],
