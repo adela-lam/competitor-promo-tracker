@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T12:18:55.879Z",
+ "updatedAt": "2026-12-05T12:02:56.664Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -942,11 +942,167 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 0,
-   "avgDiscount": 0,
-   "topDeals": []
+   "avgDiscount": 0
   },
   {
    "date": "2026-12-04",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 42,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "+ Free gift",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 16,
+   "avgDiscount": 21
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 50,
+   "headline": "Holiday Sale: Save up to 45% Off*",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "Sale price From $243",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 12,
+   "avgDiscount": 35
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 20,
+   "advertisedMax": 20,
+   "maxDollarOff": 0,
+   "headline": "CYBER SALE: 15-20% OFF EVERYTHING",
+   "codes": [],
+   "events": [
+    "Black Friday"
+   ],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 10,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-05",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 0,
+   "headline": "Holiday SALE Shop All Men Women Shoes Men's Apparel Women's Apparel",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 48,
+   "avgDiscount": 31,
+   "topDeals": [
+    {
+     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
+     "price": 46,
+     "compare": 115,
+     "pct": 60
+    },
+    {
+     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
+     "price": 48,
+     "compare": 120,
+     "pct": 60
+    },
+    {
+     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
+     "price": 30,
+     "compare": 75,
+     "pct": 60
+    },
+    {
+     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
+     "price": 42,
+     "compare": 105,
+     "pct": 60
+    },
+    {
+     "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
+     "price": 30,
+     "compare": 75,
+     "pct": 60
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
@@ -999,7 +1155,7 @@
    ]
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -1054,7 +1210,7 @@
    ]
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -1062,7 +1218,7 @@
    "maxDiscount": 40,
    "advertisedMax": 40,
    "maxDollarOff": 0,
-   "headline": "Sale price From $243",
+   "headline": "Sale price From $275",
    "codes": [],
    "events": [],
    "perks": [
@@ -1071,8 +1227,8 @@
    ],
    "urgency": false,
    "platform": "Shopify",
-   "onSaleShare": 12,
-   "avgDiscount": 35,
+   "onSaleShare": 13,
+   "avgDiscount": 31,
    "topDeals": [
     {
      "title": "The Softside Large in Olive Green",
@@ -1107,34 +1263,32 @@
    ]
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
-   "onPromo": true,
-   "maxDiscount": 20,
-   "advertisedMax": 20,
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
    "maxDollarOff": 0,
-   "headline": "CYBER SALE: 15-20% OFF EVERYTHING",
+   "headline": "",
    "codes": [],
-   "events": [
-    "Black Friday"
-   ],
+   "events": [],
    "perks": [],
-   "urgency": true,
+   "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 0,
    "avgDiscount": 0,
    "topDeals": []
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 40,
-   "advertisedMax": 40,
+   "maxDiscount": 12,
+   "advertisedMax": 12,
    "maxDollarOff": 10,
    "headline": "",
    "codes": [],
