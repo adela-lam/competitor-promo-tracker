@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T11:59:27.862Z",
+ "updatedAt": "2026-12-07T12:17:55.369Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -1190,6 +1190,129 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 48,
+   "avgDiscount": 31
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 42,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "+ Free gift",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 16,
+   "avgDiscount": 21
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 50,
+   "headline": "Holiday Sale: Save up to 45% Off*",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 89,
+   "avgDiscount": 25
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "Sale price $88 Regular price $88",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 13,
+   "avgDiscount": 31
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 12,
+   "advertisedMax": 12,
+   "maxDollarOff": 10,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 0,
+   "headline": "Holiday SALE Shop All Men Women Shoes Men's Apparel Women's Apparel",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 48,
    "avgDiscount": 31,
    "topDeals": [
     {
@@ -1225,7 +1348,7 @@
    ]
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
@@ -1278,7 +1401,7 @@
    ]
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -1333,7 +1456,7 @@
    ]
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -1386,7 +1509,7 @@
    ]
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -1405,7 +1528,7 @@
    "topDeals": []
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
