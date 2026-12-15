@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T12:57:59.542Z",
+ "updatedAt": "2026-12-15T12:46:38.161Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -2172,7 +2172,132 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 56,
-   "avgDiscount": 31,
+   "avgDiscount": 31
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 38,
+   "advertisedMax": 20,
+   "maxDollarOff": 0,
+   "headline": "Get 20% off best-sellers!",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free gift",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 17,
+   "avgDiscount": 20
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 69,
+   "advertisedMax": 45,
+   "maxDollarOff": 50,
+   "headline": "Holiday Sale: Save up to 45% Off*",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 84,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "Sale price $88 Regular price $88",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 17,
+   "avgDiscount": 29
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 30,
+   "advertisedMax": 30,
+   "maxDollarOff": 0,
+   "headline": "GET FREE SHIPPING",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 0,
+   "headline": "Holiday SALE Shop All Men Women Shoes Men's Apparel Women's Apparel",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 56,
+   "avgDiscount": 30,
    "topDeals": [
     {
      "title": "Women's Varsity Strap - Multi (Natural White Sole)",
@@ -2207,22 +2332,22 @@
    ]
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
    "onPromo": true,
    "maxDiscount": 38,
-   "advertisedMax": 20,
+   "advertisedMax": 0,
    "maxDollarOff": 0,
-   "headline": "Get 20% off best-sellers!",
+   "headline": "Free shipping on $40+. Order by December 13 for holiday delivery.",
    "codes": [],
    "events": [],
    "perks": [
     "Free gift",
     "Free shipping"
    ],
-   "urgency": true,
+   "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 17,
    "avgDiscount": 20,
@@ -2260,12 +2385,12 @@
    ]
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 69,
+   "maxDiscount": 55,
    "advertisedMax": 45,
    "maxDollarOff": 50,
    "headline": "Holiday Sale: Save up to 45% Off*",
@@ -2279,15 +2404,9 @@
    ],
    "urgency": true,
    "platform": "Shopify",
-   "onSaleShare": 84,
+   "onSaleShare": 83,
    "avgDiscount": 24,
    "topDeals": [
-    {
-     "title": "Splendor Blender Complete Set",
-     "price": 75,
-     "compare": 243,
-     "pct": 69
-    },
     {
      "title": "Knife Trio",
      "price": 75,
@@ -2311,11 +2430,17 @@
      "price": 69,
      "compare": 135,
      "pct": 49
+    },
+    {
+     "title": "Titanium Pro Cookware Duo 1.0",
+     "price": 215,
+     "compare": 414,
+     "pct": 48
     }
    ]
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -2368,7 +2493,7 @@
    ]
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -2387,20 +2512,18 @@
    "topDeals": []
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
-   "maxDiscount": 30,
-   "advertisedMax": 30,
+   "maxDiscount": 12,
+   "advertisedMax": 12,
    "maxDollarOff": 0,
-   "headline": "GET FREE SHIPPING",
+   "headline": "Free standard shipping. Ends in",
    "codes": [],
    "events": [],
-   "perks": [
-    "Free shipping"
-   ],
+   "perks": [],
    "urgency": true,
    "platform": "Shopify",
    "onSaleShare": null,
