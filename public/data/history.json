@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:15:48.030Z",
+ "updatedAt": "2026-12-22T17:59:05.055Z",
  "snapshots": [
   {
    "date": "2026-11-27",
@@ -3030,6 +3030,127 @@
    "urgency": false,
    "platform": "Shopify",
    "onSaleShare": 50,
+   "avgDiscount": 31
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Glossier",
+   "url": "https://www.glossier.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 38,
+   "advertisedMax": 20,
+   "maxDollarOff": 0,
+   "headline": "Take 20% off all full-size scents + body spritzes for a very limited time! Shop now.",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 16,
+   "avgDiscount": 19
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Our Place",
+   "url": "https://www.fromourplace.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 55,
+   "advertisedMax": 45,
+   "maxDollarOff": 64,
+   "headline": "Holiday Sale: Save up to 45% Off*",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Bundle deal",
+    "Free shipping"
+   ],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": 85,
+   "avgDiscount": 24
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Away",
+   "url": "https://www.awaytravel.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 40,
+   "advertisedMax": 40,
+   "maxDollarOff": 0,
+   "headline": "SAVE UP TO 40%",
+   "codes": [],
+   "events": [],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 13,
+   "avgDiscount": 33
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Mejuri",
+   "url": "https://www.mejuri.com/",
+   "status": "ok",
+   "onPromo": false,
+   "maxDiscount": 0,
+   "advertisedMax": 0,
+   "maxDollarOff": 0,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 0,
+   "avgDiscount": 0
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Gymshark",
+   "url": "https://www.gymshark.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 12,
+   "advertisedMax": 12,
+   "maxDollarOff": 10,
+   "headline": "",
+   "codes": [],
+   "events": [],
+   "perks": [],
+   "urgency": true,
+   "platform": "Shopify",
+   "onSaleShare": null,
+   "avgDiscount": null
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Allbirds",
+   "url": "https://www.allbirds.com/",
+   "status": "ok",
+   "onPromo": true,
+   "maxDiscount": 60,
+   "advertisedMax": 60,
+   "maxDollarOff": 0,
+   "headline": "Holiday SALE Shop All Men Women Shoes Men's Apparel Women's Apparel",
+   "codes": [],
+   "events": [
+    "Holiday Sale"
+   ],
+   "perks": [
+    "Free shipping"
+   ],
+   "urgency": false,
+   "platform": "Shopify",
+   "onSaleShare": 51,
    "avgDiscount": 31,
    "topDeals": [
     {
@@ -3065,7 +3186,7 @@
    ]
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "name": "Glossier",
    "url": "https://www.glossier.com/",
    "status": "ok",
@@ -3117,7 +3238,7 @@
    ]
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "name": "Our Place",
    "url": "https://www.fromourplace.com/",
    "status": "ok",
@@ -3152,6 +3273,12 @@
      "pct": 51
     },
     {
+     "title": "Tagine",
+     "price": 39,
+     "compare": 80,
+     "pct": 51
+    },
+    {
      "title": "Essentials Cookware Set",
      "price": 275,
      "compare": 553,
@@ -3162,17 +3289,11 @@
      "price": 69,
      "compare": 135,
      "pct": 49
-    },
-    {
-     "title": "Titanium Pro Cookware Duo 1.0",
-     "price": 215,
-     "compare": 414,
-     "pct": 48
     }
    ]
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "name": "Away",
    "url": "https://www.awaytravel.com/",
    "status": "ok",
@@ -3188,8 +3309,8 @@
    ],
    "urgency": false,
    "platform": "Shopify",
-   "onSaleShare": 13,
-   "avgDiscount": 33,
+   "onSaleShare": 16,
+   "avgDiscount": 27,
    "topDeals": [
     {
      "title": "The Softside Large in Olive Green",
@@ -3224,7 +3345,7 @@
    ]
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "name": "Mejuri",
    "url": "https://www.mejuri.com/",
    "status": "ok",
@@ -3243,17 +3364,19 @@
    "topDeals": []
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "name": "Gymshark",
    "url": "https://www.gymshark.com/",
    "status": "ok",
    "onPromo": true,
    "maxDiscount": 12,
    "advertisedMax": 12,
-   "maxDollarOff": 10,
-   "headline": "",
+   "maxDollarOff": 0,
+   "headline": "WINTER SALE STARTS IN:",
    "codes": [],
-   "events": [],
+   "events": [
+    "Winter Sale"
+   ],
    "perks": [],
    "urgency": true,
    "platform": "Shopify",
